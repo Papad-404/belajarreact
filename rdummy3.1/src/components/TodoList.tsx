@@ -20,6 +20,7 @@ export default function TodoList({
         return a.completed ? 1 : -1;
     });
 
+    //if else, kalau 0 akan menampil kan teks
     return(
         <>
         <div className="space-y-2">
@@ -33,7 +34,6 @@ export default function TodoList({
             ))
             }
         </div>
-        //if else, kalau 0 akan menampil kan teks
         {todos.length === 0 && (
             <p className="text-center text-sm text-gray-500">
                 No todos yet, add new one
